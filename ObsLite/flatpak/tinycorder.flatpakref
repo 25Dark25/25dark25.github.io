@@ -1,0 +1,10 @@
+[Flatpak Ref]
+Name=io.github._25Dark25.Tinycorder
+Branch=master
+Title=Tinycorder
+Url=https://25dark25.github.io/ObsLite/flatpak
+Homepage=https://25dark25.github.io/ObsLite/
+SuggestRemoteName=tinycorder
+RuntimeRepo=https://dl.flathub.org/repo/flathub.flatpakrepo
+IsRuntime=false
+GPGKey=mDMEaywH/xYJKwYBBAHaRw8BAQdAWfNYGtO1+HLaQIS8zFIuryWsm3xEPnS/jocuiwiEC8C0G09icyBMaXRlIEZsYXRwYWsgcmVwb3NpdG9yeYivBBMWCgBXFiEEEm70OvQotcKDi3ip+9SB3osqigkFAmssB/8bFIAAAAAABAAObWFudTIsMi41KzEuMTIsMiwxAhsDBQsJCAcCAiICBhUKCQgLAgQWAgMBAh4HAheAAAoJEPvUgd6LKooJ2TMBAKe5/lAUbxXsmCnG+EDy/BkiUXspjsYJPSZOwjMFyT/ZAP4o12z7SUHgFcI5Xddw9OsX5k9GMKvVoiD9QxbDxCV3DQ==
