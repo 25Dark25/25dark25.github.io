@@ -5,3 +5,4 @@ indexed-deltas=true
 
 [flatpak]
 title=Tinycorder
+redirect-url=https://25dark25.github.io/ObsLite/flatpak
